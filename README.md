@@ -1,0 +1,1 @@
+# TKC_Scoreboard_nextjs_version
